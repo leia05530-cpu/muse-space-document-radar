@@ -1,0 +1,25 @@
+{
+  "spec": "1",
+  "name": "证件到期雷达",
+  "version": "1.0.0",
+  "category": "生活",
+  "tags": [
+    "证件到期",
+    "合同提醒",
+    "续费日历",
+    "到期雷达"
+  ],
+  "summary": "证件合同到期倒计时，只记位置不存号码",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}

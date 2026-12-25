@@ -1,0 +1,98 @@
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 40px;
+  --text-5xl: 48px;
+  --text-5xl--line-height: 52px;
+}
+
+:root {
+  color-scheme: light dark;
+  /* Light: pale instrument panel */
+  --bg: #e8eef0;
+  --surface: #f7fafb;
+  --surface-2: #eef4f4;
+  --text: #10222b;
+  --dim: #5b7280;
+  --border: #c9d8dc;
+  --accent: #0a7d5c;
+  --on-accent: #ffffff;
+  --warn: #b45309;
+  --danger: #c62828;
+  --scope-bg: #0a1a20;
+  --scope-ring: rgba(52, 211, 153, 0.35);
+  --scope-text: #a7e8cf;
+  --radius: 14px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface-2);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0a1118;
+    --surface: #111c26;
+    --surface-2: #16242f;
+    --text: #e6f0f2;
+    --dim: #94a8b8;
+    --border: #223544;
+    --accent: #34d399;
+    --on-accent: #04231a;
+    --warn: #f5b544;
+    --danger: #f26161;
+    --scope-bg: #071318;
+    --scope-ring: rgba(52, 211, 153, 0.4);
+    --scope-text: #a7e8cf;
+  }
+}
+
+body {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+}
+
+.mono {
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes sweep {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.radar-sweep {
+  transform-origin: 50% 50%;
+  animation: sweep 9s linear infinite;
+}
+@keyframes blip {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+.radar-blip { animation: blip 2.4s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .radar-sweep, .radar-blip { animation: none; }
+}
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.25rem;
+  }
+}

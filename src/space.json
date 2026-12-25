@@ -1,0 +1,8 @@
+{
+  "description": "证件合同存放位置到期倒计时续费日历不存证件号",
+  "entry": "client/dist/index.html",
+  "name": "证件到期雷达",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "document-radar"
+}
